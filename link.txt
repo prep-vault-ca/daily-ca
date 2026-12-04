@@ -1,5 +1,5 @@
 https://raw.githubusercontent.com/prep-vault-ca/daily-ca/main/latest.pdf
 
-File: dca 3rd dec by YOGI SIR.pdf
-Updated: 2026-12-03 06:13 UTC
-SHA256: 44897c38458d760bdafbc99a65e672c02e50aa375c8d77614c0d49795afa954d
+File: dca 4th dec by Yogi sir.pdf
+Updated: 2026-12-04 14:18 UTC
+SHA256: 3c5e88f729bd6c0ef8054337e4d1a139849b3551269df7a1df42298a45fa49f0
