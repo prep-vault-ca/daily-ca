@@ -5,5 +5,5 @@ Automated daily current affairs PDFs compiled by Yogi Sir.
 ## 📥 Latest Download
 - **Direct PDF Link**: [latest.pdf](https://raw.githubusercontent.com/prep-vault-ca/daily-ca/main/latest.pdf)
 - **Link File**: [link.txt](https://raw.githubusercontent.com/prep-vault-ca/daily-ca/main/link.txt)
-- **Updated**: 2026-12-09 19:55 UTC
-- **Original File**: DCA 9th Dec by YOGI SIR.pdf
+- **Updated**: 2026-12-10 21:56 UTC
+- **Original File**: dca 10th dec by yogi sir.pdf
